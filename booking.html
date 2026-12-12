@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book a visit | Claudia Skin Studio</title>
-<meta name="description" content="Reserve a facial, peel, microdermabrasion or waxing appointment with Claudia in Newport News, Virginia.">
+<title>Book a visit | Sanctuary Studio</title>
+<meta name="description" content="Reserve a facial, peel, microdermabrasion or waxing appointment at Sanctuary Studio in Newport News, Virginia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -188,14 +188,14 @@ a{color:#1C2E22}a:hover{color:#5C7F68}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px;">
-<span id="bk-visit-label" style="font-size: 13px; font-weight: 500; color: #3A5343;">Have you seen Claudia before?</span>
+<span id="bk-visit-label" style="font-size: 13px; font-weight: 500; color: #3A5343;">Have you visited Sanctuary Studio before?</span>
 <div role="group" aria-labelledby="bk-visit-label" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;">
 <button type="button" class="opt chip seg" id="visit-new" aria-pressed="true">First visit</button>
 <button type="button" class="opt chip seg" id="visit-ret" aria-pressed="false">Returning guest</button>
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px;">
-<label for="bk-notes" style="font-size: 13px; font-weight: 500; color: #3A5343;">Anything Claudia should know? (optional)</label>
+<label for="bk-notes" style="font-size: 13px; font-weight: 500; color: #3A5343;">Anything we should know? (optional)</label>
 <textarea id="bk-notes" class="fld" rows="3" style="box-sizing: border-box; width: 100%; padding: 12px 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; line-height: 1.5; color: #1C2E22; resize: vertical;"></textarea>
 </div>
 <p id="err" role="alert" hidden style="margin: 0; font-size: 15px; font-weight: 500; color: #9B2C1F; background: #FBEDEA; border-radius: 12px; padding: 12px 14px;"></p>
@@ -286,7 +286,7 @@ a{color:#1C2E22}a:hover{color:#5C7F68}
     var p = function (n) { return String(n).padStart(2, '0'); };
     var f = function (x) { return '' + x.getFullYear() + p(x.getMonth() + 1) + p(x.getDate()) + 'T' + p(x.getHours()) + p(x.getMinutes()) + '00'; };
     return 'https://calendar.google.com/calendar/render?action=TEMPLATE'
-      + '&text=' + encodeURIComponent(svc.name + ' at Claudia Skin Studio')
+      + '&text=' + encodeURIComponent(svc.name + ' at Sanctuary Studio')
       + '&dates=' + f(s) + '/' + f(e) + '&ctz=America/New_York'
       + '&location=' + encodeURIComponent('Studio 10, The Commons, 12000 Jefferson Avenue, Newport News, VA 23602');
   }
@@ -343,7 +343,7 @@ a{color:#1C2E22}a:hover{color:#5C7F68}
     if (step === 4) {
       var name = $('bk-first').value.trim(), email = $('bk-email').value.trim();
       $('doneTitle').textContent = "You're booked, " + (name || 'friend') + '.';
-      $('doneNote').textContent = 'Claudia will confirm ' + (EMAIL.test(email) ? 'by email at ' + email : 'by text') + ' shortly.';
+      $('doneNote').textContent = 'Sanctuary Studio will confirm ' + (EMAIL.test(email) ? 'by email at ' + email : 'by text') + ' shortly.';
       $('dSvc').textContent = svc.name;
       $('dWhen').textContent = fmt(day.date, true) + ' at ' + state.time;
       $('dMeta').textContent = svc.mins + ' min · ' + svc.price;
@@ -366,8 +366,8 @@ a{color:#1C2E22}a:hover{color:#5C7F68}
     var nameOk = $('bk-first').value.trim().length > 0;
     var emailOk = EMAIL.test($('bk-email').value);
     var phoneOk = $('bk-phone').value.replace(/\D/g, '').length >= 10;
-    if (!nameOk) { setError('Add your first name so Claudia knows who to expect.'); $('bk-first').focus(); return; }
-    if (!emailOk && !phoneOk) { setError('Add an email or a 10-digit mobile number so Claudia can confirm.'); $('bk-email').focus(); return; }
+    if (!nameOk) { setError('Add your first name so we know who to expect.'); $('bk-first').focus(); return; }
+    if (!emailOk && !phoneOk) { setError('Add an email or a 10-digit mobile number so we can confirm.'); $('bk-email').focus(); return; }
     setError(''); state.step = 4; render();
   });
   $('reset').addEventListener('click', function () {
