@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a visit | Claudia Skin Studio</title>
+<meta name="description" content="Reserve a facial, peel, microdermabrasion or waxing appointment with Claudia in Newport News, Virginia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F4EE}
+[hidden]{display:none!important}
+a{color:#1C2E22}a:hover{color:#5C7F68}
+.opt{transition:box-shadow .2s,transform .2s}.opt:not(:disabled):hover{box-shadow:0 0 0 1px #1C2E22,0 10px 24px rgba(28,46,34,.10)}.opt:not(:disabled):active{transform:scale(.98)}
+.opt:focus-visible,.fld:focus-visible,.lnk:focus-visible{outline:2px solid #5C7F68;outline-offset:2px}
+.chip{box-sizing:border-box;font:inherit;font-weight:500;cursor:pointer;border:1px solid #D9DED4;background:#FFFFFF;color:#1C2E22}
+.chip[aria-pressed="true"]{background:#1C2E22;color:#F6F4EE;border-color:#1C2E22}
+.chip:disabled{background:transparent;border-color:transparent;color:#A9B2A7;cursor:default}
+.day{height:52px;padding:0;border-radius:12px;font-size:16px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center}.day small{font-size:10px;letter-spacing:1px}
+.slot{min-height:48px;padding:0 8px;border-radius:999px;font-size:15px}.seg{min-height:48px;border-radius:12px;font-size:15px}
+.bd{flex-shrink:0;width:34px;height:34px;border-radius:999px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;border:1px solid #1C2E22;color:#1C2E22}
+.bd.done{background:#1C2E22;color:#F6F4EE}.bd.todo{border-color:#B9C2B6;color:#7A877B}h2.todo{color:#7A877B}
+.lnk{flex-shrink:0;min-height:44px;padding:0 6px;background:none;border:none;font:inherit;font-size:15px;font-weight:500;color:#1C2E22;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+.btn{transition:transform .3s,box-shadow .3s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(28,46,34,.24)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.in{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{to{stroke-dashoffset:0}}.ck{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .7s .35s ease-out forwards}
+@media (prefers-reduced-motion:reduce){.in{animation:none}.ck{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div style="font-family: Figtree, system-ui, sans-serif; font-weight: 400; color: #1C2E22; background: #F6F4EE; width: 100%; min-height: 100vh; box-sizing: border-box;">
+
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px clamp(20px, 5vw, 72px); border-bottom: 1px solid #D3D9CF;">
+<a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 14px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1; color: #1C2E22;">Claudia</span>
+<span style="width: 1px; height: 28px; background: #9DB3A2;" aria-hidden="true"></span>
+<span style="font-size: 10px; font-weight: 600; letter-spacing: 3px; line-height: 1.6; color: #4A6652;">SKIN<br>STUDIO</span>
+</a>
+<a href="index.html" style="font-size: 14px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 5px;">Back to site</a>
+</header>
+
+<main style="max-width: 680px; margin: 0 auto; box-sizing: border-box; padding: clamp(28px, 5vw, 64px) clamp(20px, 4vw, 24px) 96px; display: flex; flex-direction: column; gap: 28px;">
+
+<div id="flow" style="display: flex; flex-direction: column; gap: 28px;">
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<p id="stepLabel" style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; color: #4A6652;">STEP 1 OF 3</p>
+<div style="height: 3px; background: #D9DED4; border-radius: 999px; overflow: hidden;" aria-hidden="true"><div id="bar" style="height: 100%; background: #1C2E22; border-radius: 999px; transition: width .5s cubic-bezier(.2,.7,.2,1); width: 33%;"></div></div>
+<h1 style="margin: 8px 0 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(44px, 7vw, 76px); line-height: 1; letter-spacing: -0.5px;">Reserve your <span style="font-style: italic; color: #5C7F68;">visit</span></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A5343;">Three quick steps. No payment is taken today.</p>
+</div>
+
+<section style="border-top: 1px solid #C9D0C5; padding-top: 20px; display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+<div style="display: flex; align-items: center; gap: 14px; min-width: 0;">
+<span class="bd" id="b1">1</span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px;">
+<h2 id="h1" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.1;">Choose your treatment</h2>
+<p id="sum1" hidden style="margin: 0; font-size: 15px; line-height: 1.4; color: #3A5343;"></p>
+</div>
+</div>
+<button type="button" class="lnk" id="edit1" hidden>Change</button>
+</div>
+<div id="body1" class="in" style="display: flex; flex-direction: column; gap: 10px;">
+<button type="button" class="opt" data-svc="facial" style="display: flex; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; text-align: left; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 18px; padding: 10px 16px 10px 10px; font: inherit; color: inherit; cursor: pointer;">
+<img src="images/signature-facial.jpg" alt="" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; object-fit: cover; object-position: 62% 50%;">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1;">Signature Facial</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4A6652;">A full cleanse, exfoliation and mask. The place to begin.</span>
+<span class="sel" hidden style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #4A6652;">SELECTED</span>
+</span>
+<span style="flex-shrink: 0; text-align: right; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 16px; font-weight: 600;">$95</span>
+<span style="font-size: 13px; color: #4A6652;">60 min</span>
+</span>
+</button>
+<button type="button" class="opt" data-svc="hydra" style="display: flex; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; text-align: left; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 18px; padding: 10px 16px 10px 10px; font: inherit; color: inherit; cursor: pointer;">
+<img src="images/hydraderm.jpg" alt="" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; object-fit: cover; object-position: 50% 40%;">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1;">HydraDerm Facial</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4A6652;">Cleanse, extract and hydrate in one pass.</span>
+<span class="sel" hidden style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #4A6652;">SELECTED</span>
+</span>
+<span style="flex-shrink: 0; text-align: right; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 16px; font-weight: 600;">$165</span>
+<span style="font-size: 13px; color: #4A6652;">60 min</span>
+</span>
+</button>
+<button type="button" class="opt" data-svc="micro" style="display: flex; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; text-align: left; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 18px; padding: 10px 16px 10px 10px; font: inherit; color: inherit; cursor: pointer;">
+<img src="images/microdermabrasion.jpg" alt="" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; object-fit: cover; object-position: 50% 70%;">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1;">Microdermabrasion</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4A6652;">Smoother texture and brighter skin.</span>
+<span class="sel" hidden style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #4A6652;">SELECTED</span>
+</span>
+<span style="flex-shrink: 0; text-align: right; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 16px; font-weight: 600;">$120</span>
+<span style="font-size: 13px; color: #4A6652;">45 min</span>
+</span>
+</button>
+<button type="button" class="opt" data-svc="peel" style="display: flex; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; text-align: left; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 18px; padding: 10px 16px 10px 10px; font: inherit; color: inherit; cursor: pointer;">
+<img src="images/chemical-peel.jpg" alt="" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; object-fit: cover; object-position: 50% 38%;">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1;">Chemical Peel</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4A6652;">For tone, texture and clarity.</span>
+<span class="sel" hidden style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #4A6652;">SELECTED</span>
+</span>
+<span style="flex-shrink: 0; text-align: right; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 16px; font-weight: 600;">from $110</span>
+<span style="font-size: 13px; color: #4A6652;">30 min</span>
+</span>
+</button>
+<button type="button" class="opt" data-svc="wax" style="display: flex; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; text-align: left; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 18px; padding: 10px 16px 10px 10px; font: inherit; color: inherit; cursor: pointer;">
+<img src="images/waxing.jpg" alt="" style="width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; object-fit: cover; object-position: 64% 50%;">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1;">Waxing</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4A6652;">Brows, lip, face and body.</span>
+<span class="sel" hidden style="font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: #4A6652;">SELECTED</span>
+</span>
+<span style="flex-shrink: 0; text-align: right; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 16px; font-weight: 600;">from $15</span>
+<span style="font-size: 13px; color: #4A6652;">15 min</span>
+</span>
+</button>
+</div>
+</section>
+
+<section style="border-top: 1px solid #C9D0C5; padding-top: 20px; display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+<div style="display: flex; align-items: center; gap: 14px; min-width: 0;">
+<span class="bd" id="b2">2</span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px;">
+<h2 id="h2" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.1;">Pick a day and time</h2>
+<p id="sum2" hidden style="margin: 0; font-size: 15px; line-height: 1.4; color: #3A5343;"></p>
+</div>
+</div>
+<button type="button" class="lnk" id="edit2" hidden>Change</button>
+</div>
+<div id="body2" class="in" hidden style="display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; align-items: baseline;">
+<p id="range" style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; color: #4A6652;"></p>
+<p style="margin: 0; font-size: 13px; color: #4A6652;">Closed Sunday and Monday</p>
+</div>
+<div id="cal" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; text-align: center;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Sun</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Mon</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Tue</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Wed</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Thu</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Fri</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4A6652; padding-bottom: 4px;">Sat</span>
+</div>
+<p id="noDate" style="margin: 0; font-size: 15px; color: #4A6652;">Choose a day to see open times.</p>
+<div id="times" class="in" hidden style="display: flex; flex-direction: column; gap: 14px; padding-top: 6px;">
+<p id="dateLong" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1;"></p>
+<div id="slots" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px;"></div>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #C9D0C5; padding-top: 20px; display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+<div style="display: flex; align-items: center; gap: 14px; min-width: 0;">
+<span class="bd" id="b3">3</span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px;">
+<h2 id="h3" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.1;">Your details</h2>
+</div>
+</div>
+</div>
+<div id="body3" class="in" hidden style="display: flex; flex-direction: column; gap: 16px;">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 12px;">
+<div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 6px;">
+<label for="bk-first" style="font-size: 13px; font-weight: 500; color: #3A5343;">First name</label>
+<input id="bk-first" class="fld" type="text" autocomplete="given-name" style="height: 52px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; color: #1C2E22;">
+</div>
+<div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 6px;">
+<label for="bk-last" style="font-size: 13px; font-weight: 500; color: #3A5343;">Last name</label>
+<input id="bk-last" class="fld" type="text" autocomplete="family-name" style="height: 52px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; color: #1C2E22;">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 12px;">
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 6px;">
+<label for="bk-email" style="font-size: 13px; font-weight: 500; color: #3A5343;">Email</label>
+<input id="bk-email" class="fld" type="email" autocomplete="email" style="height: 52px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; color: #1C2E22;">
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px;">
+<label for="bk-phone" style="font-size: 13px; font-weight: 500; color: #3A5343;">Mobile</label>
+<input id="bk-phone" class="fld" type="tel" autocomplete="tel" style="height: 52px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; color: #1C2E22;">
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<span id="bk-visit-label" style="font-size: 13px; font-weight: 500; color: #3A5343;">Have you seen Claudia before?</span>
+<div role="group" aria-labelledby="bk-visit-label" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;">
+<button type="button" class="opt chip seg" id="visit-new" aria-pressed="true">First visit</button>
+<button type="button" class="opt chip seg" id="visit-ret" aria-pressed="false">Returning guest</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<label for="bk-notes" style="font-size: 13px; font-weight: 500; color: #3A5343;">Anything Claudia should know? (optional)</label>
+<textarea id="bk-notes" class="fld" rows="3" style="box-sizing: border-box; width: 100%; padding: 12px 14px; border: 1px solid #C9D0C5; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 16px; line-height: 1.5; color: #1C2E22; resize: vertical;"></textarea>
+</div>
+<p id="err" role="alert" hidden style="margin: 0; font-size: 15px; font-weight: 500; color: #9B2C1F; background: #FBEDEA; border-radius: 12px; padding: 12px 14px;"></p>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-top: 8px; padding-top: 20px; border-top: 1px solid #D3D9CF;">
+<p id="recap" style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A5343;"></p>
+<button type="button" class="btn" id="confirm" style="width: 100%; min-height: 58px; border: none; border-radius: 999px; background: #1C2E22; color: #F6F4EE; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer;">Confirm booking</button>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4A6652; text-align: center;">No payment today. Free to reschedule up to 24 hours before your visit.</p>
+</div>
+</div>
+</section>
+</div>
+
+<div id="done" class="in" hidden style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; padding-top: clamp(8px, 4vw, 40px);">
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Booking confirmed"><circle cx="32" cy="32" r="30" stroke="#5C7F68" stroke-width="2"></circle><path class="ck" d="M20 33l8 8 16-18" stroke="#1C2E22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h1 id="doneTitle" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(44px, 7vw, 76px); line-height: 1; letter-spacing: -0.5px;"></h1>
+<p id="doneNote" style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A5343; max-width: 460px;"></p>
+<div style="width: 100%; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D9DED4; border-radius: 20px; padding: 6px 24px; text-align: left;">
+<div style="display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid #E6EBE2;">
+<span style="font-size: 14px; color: #4A6652;">Treatment</span>
+<span id="dSvc" style="font-size: 16px; font-weight: 500; text-align: right;"></span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid #E6EBE2;">
+<span style="font-size: 14px; color: #4A6652;">When</span>
+<span id="dWhen" style="font-size: 16px; font-weight: 500; text-align: right;"></span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid #E6EBE2;">
+<span style="font-size: 14px; color: #4A6652;">Length and price</span>
+<span id="dMeta" style="font-size: 16px; font-weight: 500; text-align: right;"></span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 20px; padding: 16px 0;">
+<span style="font-size: 14px; color: #4A6652;">Where</span>
+<span style="font-size: 16px; font-weight: 500; text-align: right;">Studio 12, The Commons<br>12000 Jefferson Avenue</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; width: 100%;">
+<a class="btn" id="calLink" href="https://calendar.google.com" target="_blank" rel="noopener" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 0 28px; min-height: 54px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: #1C2E22; color: #F6F4EE;">Add to Google Calendar</a>
+<a href="index.html" style="text-decoration: none; font-size: 15px; font-weight: 500; padding: 0 28px; min-height: 54px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #1C2E22; box-sizing: border-box;">Back to the site</a>
+</div>
+<button type="button" class="lnk" id="reset">Book another visit</button>
+</div>
+
+</main>
+</div>
+<script>
+(function () {
+  // Prototype only: nothing here is saved or sent anywhere, and open times are generated.
+  var SERVICES = {
+    facial: { name: 'Signature Facial', mins: 60, price: '$95' },
+    hydra: { name: 'HydraDerm Facial', mins: 60, price: '$165' },
+    micro: { name: 'Microdermabrasion', mins: 45, price: '$120' },
+    peel: { name: 'Chemical Peel', mins: 30, price: 'from $110' },
+    wax: { name: 'Waxing', mins: 15, price: 'from $15' }
+  };
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var EMAIL = /\S+@\S+\.\S+/;
+  var state = { step: 1, svc: null, day: null, time: null, visit: 'new' };
+  var $ = function (id) { return document.getElementById(id); };
+  var show = function (el, on) { el.hidden = !on; };
+
+  function fmt(d, long) {
+    if (long) return WEEKDAYS[d.getDay()] + ', ' + MONTHS[d.getMonth()] + ' ' + d.getDate();
+    return WEEKDAYS[d.getDay()].slice(0, 3) + ', ' + MONTHS[d.getMonth()].slice(0, 3) + ' ' + d.getDate();
+  }
+
+  // Three weeks, starting with the week that holds tomorrow. Open Tuesday to Saturday.
+  var first = new Date(); first.setHours(0, 0, 0, 0); first.setDate(first.getDate() + 1);
+  var start = new Date(first); start.setDate(first.getDate() - first.getDay());
+  var days = [];
+  for (var i = 0; i < 21; i++) {
+    var d = new Date(start); d.setDate(start.getDate() + i);
+    days.push({ i: i, date: d, dow: d.getDay(), open: d >= first && d.getDay() >= 2 });
+  }
+
+  function slotsFor(day) {
+    var base = day.dow === 6
+      ? ['9:00 AM', '10:15 AM', '11:30 AM', '12:45 PM', '1:45 PM']
+      : ['10:00 AM', '11:15 AM', '12:30 PM', '2:00 PM', '3:15 PM', '4:30 PM', '5:45 PM'];
+    var n = day.date.getDate();
+    return base.filter(function (t, k) { return ((n * 7 + k * 3) % 5) !== 0; });
+  }
+
+  function calUrl(svc, day, time) {
+    var m = /^(\d+):(\d+) (AM|PM)$/.exec(time);
+    var h = Number(m[1]) % 12; if (m[3] === 'PM') h += 12;
+    var s = new Date(day.date); s.setHours(h, Number(m[2]), 0, 0);
+    var e = new Date(s.getTime() + svc.mins * 60000);
+    var p = function (n) { return String(n).padStart(2, '0'); };
+    var f = function (x) { return '' + x.getFullYear() + p(x.getMonth() + 1) + p(x.getDate()) + 'T' + p(x.getHours()) + p(x.getMinutes()) + '00'; };
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+      + '&text=' + encodeURIComponent(svc.name + ' at Claudia Skin Studio')
+      + '&dates=' + f(s) + '/' + f(e) + '&ctz=America/New_York'
+      + '&location=' + encodeURIComponent('Studio 12, The Commons, 12000 Jefferson Avenue, Newport News, VA 23602');
+  }
+
+  // Build the calendar once.
+  $('range').textContent = (fmt(days[0].date).slice(5) + ' to ' + fmt(days[20].date).slice(5)).toUpperCase();
+  days.forEach(function (x) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'opt chip day'; b.disabled = !x.open;
+    b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', fmt(x.date, true) + (x.open ? '' : ', unavailable'));
+    var num = document.createElement('span'); num.textContent = x.date.getDate(); b.appendChild(num);
+    if (x.i === 0 || x.date.getDate() === 1) {
+      var mon = document.createElement('small'); mon.textContent = MONTHS[x.date.getMonth()].slice(0, 3); b.appendChild(mon);
+    }
+    b.addEventListener('click', function () { state.day = x.i; state.time = null; render(); });
+    x.el = b; $('cal').appendChild(b);
+  });
+
+  function render() {
+    var step = state.step, svc = state.svc ? SERVICES[state.svc] : null;
+    var day = state.day === null ? null : days[state.day];
+    show($('flow'), step < 4); show($('done'), step === 4);
+    $('stepLabel').textContent = 'STEP ' + Math.min(step, 3) + ' OF 3';
+    $('bar').style.width = (step === 1 ? 33 : step === 2 ? 66 : 100) + '%';
+    [1, 2, 3].forEach(function (n) {
+      $('b' + n).className = 'bd' + (step > n ? ' done' : step < n ? ' todo' : '');
+      $('h' + n).className = step < n ? 'todo' : '';
+      show($('body' + n), step === n);
+    });
+    show($('sum1'), step > 1 && !!svc); show($('edit1'), step > 1 && !!svc);
+    $('sum1').textContent = svc ? svc.name + ' · ' + svc.mins + ' min · ' + svc.price : '';
+    show($('sum2'), step > 2 && !!state.time); show($('edit2'), step > 2 && !!state.time);
+    $('sum2').textContent = day && state.time ? fmt(day.date) + ' at ' + state.time : '';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-svc]'), function (b) {
+      show(b.querySelector('.sel'), b.getAttribute('data-svc') === state.svc);
+    });
+    days.forEach(function (x) { x.el.setAttribute('aria-pressed', String(day !== null && day.i === x.i)); });
+    show($('noDate'), !day); show($('times'), !!day);
+    var box = $('slots'); box.textContent = '';
+    if (day) {
+      $('dateLong').textContent = fmt(day.date, true);
+      slotsFor(day).forEach(function (t) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'opt chip slot'; b.textContent = t;
+        b.setAttribute('aria-pressed', String(state.time === t));
+        b.addEventListener('click', function () { state.time = t; state.step = 3; setError(''); render(); });
+        box.appendChild(b);
+      });
+    }
+    $('recap').textContent = svc && day && state.time ? svc.name + ' · ' + fmt(day.date) + ' at ' + state.time + ' · ' + svc.price : '';
+    $('visit-new').setAttribute('aria-pressed', String(state.visit === 'new'));
+    $('visit-ret').setAttribute('aria-pressed', String(state.visit === 'ret'));
+    if (step === 4) {
+      var name = $('bk-first').value.trim(), email = $('bk-email').value.trim();
+      $('doneTitle').textContent = "You're booked, " + (name || 'friend') + '.';
+      $('doneNote').textContent = 'Claudia will confirm ' + (EMAIL.test(email) ? 'by email at ' + email : 'by text') + ' shortly.';
+      $('dSvc').textContent = svc.name;
+      $('dWhen').textContent = fmt(day.date, true) + ' at ' + state.time;
+      $('dMeta').textContent = svc.mins + ' min · ' + svc.price;
+      $('calLink').href = calUrl(svc, day, state.time);
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function setError(msg) { $('err').textContent = msg; show($('err'), !!msg); }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-svc]'), function (b) {
+    b.addEventListener('click', function () { state.svc = b.getAttribute('data-svc'); state.step = state.time ? 3 : 2; render(); });
+  });
+  $('edit1').addEventListener('click', function () { state.step = 1; render(); });
+  $('edit2').addEventListener('click', function () { state.step = 2; render(); });
+  $('visit-new').addEventListener('click', function () { state.visit = 'new'; render(); });
+  $('visit-ret').addEventListener('click', function () { state.visit = 'ret'; render(); });
+  ['bk-first', 'bk-email', 'bk-phone'].forEach(function (id) { $(id).addEventListener('input', function () { setError(''); }); });
+  $('confirm').addEventListener('click', function () {
+    var nameOk = $('bk-first').value.trim().length > 0;
+    var emailOk = EMAIL.test($('bk-email').value);
+    var phoneOk = $('bk-phone').value.replace(/\D/g, '').length >= 10;
+    if (!nameOk) { setError('Add your first name so Claudia knows who to expect.'); $('bk-first').focus(); return; }
+    if (!emailOk && !phoneOk) { setError('Add an email or a 10-digit mobile number so Claudia can confirm.'); $('bk-email').focus(); return; }
+    setError(''); state.step = 4; render();
+  });
+  $('reset').addEventListener('click', function () {
+    state = { step: 1, svc: null, day: null, time: null, visit: 'new' };
+    ['bk-first', 'bk-last', 'bk-email', 'bk-phone', 'bk-notes'].forEach(function (id) { $(id).value = ''; });
+    setError(''); render(); window.scrollTo(0, 0);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
